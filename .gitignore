@@ -1,0 +1,136 @@
+# .gitignore
+
+# Зависимости Go
+/vendor/
+/go.sum.bak
+/go.mod.bak
+
+# Бинарные файлы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/main
+/map_pin_go
+/bin/
+/dist/
+/build/
+
+# Файлы отладки
+*.deb
+*.dmg
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Конфигурационные файлы с секретами
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker
+docker-compose.override.yml
+*.dockerignore
+.docker/
+Dockerfile.dev
+
+# Данные PostgreSQL (локальные)
+*.sql
+*.dump
+*.backup
+/postgres-data/
+/pgdata/
+*.pgdata
+
+# Volumes Docker (локальные копии)
+/postgres_data/
+/pgadmin_data/
+/volumes/
+/data/
+
+# Логи
+*.log
+logs/
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.editorconfig
+*.iml
+.project
+.classpath
+.settings/
+*.sublime-*
+/.idea_modules/
+*.komodoproject
+
+# Файлы тестов
+*.test
+*.bench
+coverage.out
+coverage.html
+*.coverprofile
+*.cov
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Файлы миграций (если содержат данные)
+/migrations/*.down.sql
+/migrations/*.up.sql
+
+# SSL сертификаты (если есть локально)
+*.crt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Air (горячая перезагрузка Go)
+.air.toml
+tmp/
+
+# Докер-специфичные
+.docker/
+docker-compose.override.yml
+
+# Файлы с приватными ключами
+*.pem
+*.key
+*.priv
+*.id_rsa
+
+# Файлы конфигурации с паролями
+config.local.*
+config.dev.*
+*secret*
+*password*
+*credentials*
